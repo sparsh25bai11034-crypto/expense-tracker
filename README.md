@@ -30,4 +30,6 @@ This is a simple Python project that helps students track their daily expenses. 
 - Charts and graphs
 
 ## 👨‍💻 Author
-Your Name
+Sparsh gupta
+This project was created as part of byop
+
